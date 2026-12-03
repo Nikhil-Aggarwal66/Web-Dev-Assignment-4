@@ -1,4 +1,4 @@
-# Prompt Quizzer - A Quiz Game
+# A Quiz Game
 
 ## About the Project
 This is a simple JavaScript quiz game.
